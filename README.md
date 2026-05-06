@@ -1,4 +1,5 @@
 # Fight Smoker
+#Created by Lae,Being,小欧，Nomad，Windy，柠檬
 
 Fight Smoker is a hackathon demo that combines three parts:
 
